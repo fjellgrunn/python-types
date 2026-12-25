@@ -1,4 +1,10 @@
+[![Fjell Types · Python. Primary and contained Items.](https://raw.githubusercontent.com/fjellgrunn/.github/852d51c72c2be6148576036a765d66b113c54f45/art/python-types.jpg)](https://getfjell.com/types.html?language=python)
+
+[Field guide](https://getfjell.com/types.html?language=python) · [Diagram](https://getfjell.com/diagrams.html?language=python#flow-types) · [Connections](https://getfjell.com/architecture.html?language=python#part-types) · [Playbook](https://github.com/fjellgrunn/python-types/blob/deb16285d7f57ea5e4dc99bd98cae6e60ede4511/docs/playbooks.md) · [For agents](https://getfjell.com/agents.html)
+
 # Fjell types for Python
+
+> Choose this when a record needs its parent to be identified. Test entry `0` in two accounts and keep the two keys distinct.
 
 **Source preview · Python 3.11+ · Apache-2.0**
 
